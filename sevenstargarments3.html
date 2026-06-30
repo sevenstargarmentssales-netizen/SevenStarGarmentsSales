@@ -1,0 +1,2018 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Seven Star Garments – Wholesale Jeans Manufacturer, Mumbai</title>
+  <meta name="description" content="Wholesale jeans manufacturer based in Goregaon West, Mumbai. Baggy, straight fit denim at ₹450–₹650/pc. Bulk orders, PAN India delivery." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.x/dist/tabler-icons.min.css" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --brand: #1e3a5f;
+      --brand-dark: #10243d;
+      --brand-light: #4b6b94;
+      --black: #2a2a2a;
+      --bg: #f9f8f6;
+      --bg-alt: #f1ebe4;
+      --bg-card: #ffffff;
+      --border: #e5dfd6;
+      --text: #2a2a2a;
+      --muted: #8a8580;
+      --radius: 10px;
+      --radius-lg: 14px;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      color: var(--text);
+      background: var(--bg);
+      font-size: 15px;
+      line-height: 1.6;
+    }
+
+    /* ── NAV ── */
+    nav {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(249,248,246,0.98);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 16px 40px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+    }
+
+    .menu-toggle {
+      display: none;
+      background: none;
+      border: none;
+      font-size: 24px;
+      cursor: pointer;
+      color: var(--text);
+    }
+
+    .menu-toggle.active ~ .nav-links {
+      display: flex;
+    }
+
+    nav.mobile-open .nav-links {
+      display: flex !important;
+    }
+
+    .logo {
+      font-size: 18px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      background: linear-gradient(135deg, #B8956D 0%, #8B7355 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .logo .star { 
+      font-size: 22px;
+      background: none;
+      -webkit-text-fill-color: #C89968;
+      color: #C89968;
+      font-weight: 700;
+    }
+    .logo .sub { 
+      font-weight: 500; 
+      font-size: 11px; 
+      color: var(--muted); 
+      margin-left: 6px; 
+      letter-spacing: 0.8px;
+      -webkit-text-fill-color: var(--muted);
+      background: none;
+    }
+
+    .nav-links { display: flex; gap: 32px; list-style: none; }
+    .nav-links a { font-size: 13px; color: var(--muted); text-decoration: none; transition: color 0.2s; font-weight: 500; }
+    .nav-links a:hover { color: #B8956D; }
+
+    .nav-cta {
+      background: linear-gradient(135deg, #B8956D 0%, #8B7355 100%);
+      color: #fff;
+      border: none;
+      border-radius: var(--radius);
+      padding: 10px 22px;
+      font-size: 13px;
+      font-weight: 600;
+      font-family: inherit;
+      cursor: pointer;
+      transition: all 0.3s;
+    }
+    .nav-cta:hover { 
+      transform: translateY(-2px);
+      box-shadow: 0 4px 12px rgba(184, 149, 109, 0.3);
+    }
+
+    /* ── HERO ── */
+    .hero {
+      background: linear-gradient(135deg, #faf9f7 0%, #f3ede4 100%);
+      padding: 80px 40px 72px;
+      display: flex;
+      align-items: center;
+      gap: 48px;
+    }
+
+    .hero-text { flex: 1; }
+
+    .hero-badge {
+      display: inline-block;
+      background: linear-gradient(135deg, #B8956D 0%, #8B7355 100%);
+      color: #fff;
+      font-size: 11px;
+      font-weight: 700;
+      padding: 6px 16px;
+      border-radius: 20px;
+      letter-spacing: 1.8px;
+      text-transform: uppercase;
+      margin-bottom: 20px;
+    }
+
+    .hero h1 {
+      font-size: 48px;
+      font-weight: 700;
+      line-height: 1.12;
+      margin-bottom: 16px;
+      color: var(--text);
+    }
+    .hero h1 em { color: #B8956D; font-style: normal; }
+
+    .hero-sub {
+      font-size: 16px;
+      color: var(--muted);
+      line-height: 1.8;
+      max-width: 480px;
+      margin-bottom: 36px;
+    }
+
+    .hero-btns { display: flex; gap: 14px; flex-wrap: wrap; }
+
+    .btn-dark {
+      background: linear-gradient(135deg, #B8956D 0%, #8B7355 100%);
+      color: #fff;
+      border: none;
+      border-radius: var(--radius);
+      padding: 13px 28px;
+      font-size: 14px;
+      font-weight: 600;
+      font-family: inherit;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      text-decoration: none;
+      transition: all 0.3s;
+    }
+    .btn-dark:hover { 
+      transform: translateY(-3px);
+      box-shadow: 0 8px 20px rgba(184, 149, 109, 0.35);
+    }
+
+    .btn-outline {
+      background: rgba(255,255,255,0.8);
+      color: #B8956D;
+      border: 2px solid #B8956D;
+      border-radius: var(--radius);
+      padding: 11px 26px;
+      font-size: 14px;
+      font-weight: 600;
+      font-family: inherit;
+      cursor: pointer;
+      text-decoration: none;
+      transition: all 0.3s;
+    }
+    .btn-outline:hover { 
+      background: #B8956D;
+      color: #fff;
+      transform: translateY(-3px);
+    }
+
+    .hero-visual {
+      flex: 0 0 280px;
+      height: 300px;
+      background: linear-gradient(135deg, #E8DDD0 0%, #D6CCC0 100%);
+      border-radius: var(--radius-lg);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      color: var(--muted);
+      box-shadow: 0 8px 24px rgba(0,0,0,0.08);
+    }
+    .hero-visual i { font-size: 72px; color: #B8956D; opacity: 0.6; }
+    .hero-visual span { font-size: 13px; font-weight: 600; }
+
+    /* ── STATS ── */
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+      background: var(--bg-card);
+    }
+
+    .stat {
+      text-align: center;
+      padding: 28px 12px;
+      border-right: 1px solid var(--border);
+    }
+    .stat:last-child { border-right: none; }
+    .stat-num { 
+      font-size: 28px; 
+      font-weight: 700; 
+      color: #B8956D;
+    }
+    .stat-label { font-size: 12px; color: var(--muted); margin-top: 6px; font-weight: 500; }
+
+    /* ── SECTIONS ── */
+    section { padding: 64px 40px; }
+    section.alt { background: var(--bg-alt); }
+
+    .section-eyebrow {
+      font-size: 11px;
+      letter-spacing: 2.8px;
+      text-transform: uppercase;
+      color: #B8956D;
+      font-weight: 700;
+      margin-bottom: 12px;
+    }
+
+    .section-title {
+      font-size: 40px;
+      font-weight: 700;
+      line-height: 1.2;
+      margin-bottom: 24px;
+      color: var(--text);
+    }
+
+    .section-sub {
+      font-size: 16px;
+      color: var(--muted);
+      margin-bottom: 40px;
+      line-height: 1.8;
+    }
+
+    /* ── FEATURED PRODUCTS ── */
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 20px;
+      margin-bottom: 24px;
+    }
+
+    .product-card {
+      background: var(--bg-card);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      border: 1px solid var(--border);
+      transition: all 0.3s;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .product-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 12px 32px rgba(0,0,0,0.12);
+    }
+
+    .product-image {
+      aspect-ratio: 1;
+      background: linear-gradient(135deg, #E8DDD0 0%, #D6CCC0 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--muted);
+      font-size: 48px;
+    }
+
+    .product-info {
+      padding: 16px;
+      flex-grow: 1;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .product-name {
+      font-size: 14px;
+      font-weight: 600;
+      margin-bottom: 8px;
+      color: var(--text);
+    }
+
+    .product-price {
+      font-size: 13px;
+      color: var(--muted);
+      margin-bottom: 12px;
+    }
+
+    .product-desc {
+      font-size: 12px;
+      color: var(--muted);
+      margin-bottom: 12px;
+      flex-grow: 1;
+    }
+
+    .product-btn {
+      background: linear-gradient(135deg, #B8956D 0%, #8B7355 100%);
+      color: #fff;
+      border: none;
+      border-radius: var(--radius);
+      padding: 8px 12px;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.3s;
+      font-family: inherit;
+    }
+
+    .product-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 4px 12px rgba(184, 149, 109, 0.3);
+    }
+
+    /* ── OUR BRANDS ── */
+    .brands-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 20px;
+      margin-bottom: 36px;
+    }
+
+    .brand-card {
+      background: var(--bg-card);
+      border-radius: var(--radius-lg);
+      padding: 32px 24px;
+      text-align: center;
+      border: 1px solid var(--border);
+      transition: all 0.3s;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .brand-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 8px 24px rgba(0,0,0,0.1);
+      border-color: #B8956D;
+    }
+
+    .brand-logo {
+      width: 80px;
+      height: 80px;
+      background: linear-gradient(135deg, #E8DDD0 0%, #D6CCC0 100%);
+      border-radius: var(--radius);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 16px;
+      font-size: 32px;
+      color: #B8956D;
+      font-weight: 700;
+    }
+
+    .brand-name {
+      font-size: 16px;
+      font-weight: 600;
+      margin-bottom: 8px;
+      color: var(--text);
+    }
+
+    .brand-desc {
+      font-size: 13px;
+      color: var(--muted);
+      margin-bottom: 16px;
+      line-height: 1.6;
+    }
+
+    /* ── OUR COLLECTION STYLES ── */
+    .collection-intro {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 48px;
+      align-items: center;
+      margin-bottom: 64px;
+    }
+
+    .collection-text h3 {
+      font-size: 24px;
+      font-weight: 700;
+      margin-bottom: 16px;
+      color: var(--text);
+    }
+
+    .collection-text p {
+      font-size: 15px;
+      color: var(--muted);
+      line-height: 1.8;
+      margin-bottom: 16px;
+    }
+
+    .collection-text ul {
+      list-style: none;
+      margin-bottom: 24px;
+    }
+
+    .collection-text li {
+      font-size: 14px;
+      color: var(--text);
+      padding: 8px 0;
+      padding-left: 28px;
+      position: relative;
+    }
+
+    .collection-text li::before {
+      content: '✓';
+      position: absolute;
+      left: 0;
+      color: #B8956D;
+      font-weight: 700;
+      font-size: 16px;
+    }
+
+    .collection-image {
+      width: 100%;
+      aspect-ratio: 1;
+      background: linear-gradient(135deg, #E8DDD0 0%, #D6CCC0 100%);
+      border-radius: var(--radius-lg);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--muted);
+      font-size: 64px;
+    }
+
+    .carousel-section {
+      margin-bottom: 48px;
+      background: linear-gradient(135deg, rgba(184, 149, 109, 0.08) 0%, rgba(184, 149, 109, 0.04) 100%);
+      padding: 32px;
+      border-radius: var(--radius-lg);
+      border: 1px solid rgba(184, 149, 109, 0.15);
+      box-shadow: inset 0 1px 3px rgba(184, 149, 109, 0.08);
+    }
+
+    .carousel-section h3 {
+      font-size: 24px;
+      font-weight: 700;
+      margin-bottom: 28px;
+      color: var(--text);
+      text-shadow: 0 1px 2px rgba(184, 149, 109, 0.1);
+      letter-spacing: 0.5px;
+    }
+
+    .carousel-wrapper {
+      position: relative;
+      margin-bottom: 24px;
+    }
+
+    .carousel-container {
+      overflow: hidden;
+      border-radius: var(--radius-lg);
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+    }
+
+    .carousel-track {
+      display: flex;
+      transition: transform 0.5s ease-in-out;
+    }
+
+    .carousel-slide {
+      min-width: 100%;
+      aspect-ratio: 1.2;
+      background: linear-gradient(135deg, #F5F0E8 0%, #EFE9E0 100%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      color: var(--muted);
+      padding: 30px;
+      text-align: center;
+      border: 1px solid rgba(184, 149, 109, 0.2);
+      box-shadow: inset 0 2px 8px rgba(184, 149, 109, 0.08), 0 4px 12px rgba(0,0,0,0.05);
+    }
+
+    .carousel-slide-icon {
+      font-size: 48px;
+      color: #B8956D;
+      margin-bottom: 14px;
+      opacity: 0.9;
+      text-shadow: 0 2px 4px rgba(184, 149, 109, 0.2);
+    }
+
+    .carousel-slide-title {
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--text);
+      margin-bottom: 10px;
+      letter-spacing: 0.3px;
+    }
+
+    .carousel-slide-desc {
+      font-size: 13px;
+      color: var(--muted);
+      line-height: 1.7;
+      margin-bottom: 6px;
+    }
+
+    .carousel-slide-detail {
+      font-size: 12px;
+      color: #B8956D;
+      font-weight: 600;
+      margin-top: 8px;
+      padding-top: 8px;
+      border-top: 1px solid rgba(184, 149, 109, 0.2);
+      line-height: 1.5;
+    }
+
+    .carousel-controls {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 100%;
+      display: flex;
+      justify-content: space-between;
+      pointer-events: none;
+      padding: 0 16px;
+    }
+
+    .carousel-btn {
+      background: rgba(255, 255, 255, 0.9);
+      border: none;
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      pointer-events: all;
+      transition: all 0.3s;
+      color: #B8956D;
+      font-size: 18px;
+    }
+
+    .carousel-btn:hover {
+      background: #B8956D;
+      color: #fff;
+    }
+
+    .carousel-indicators {
+      display: flex;
+      gap: 8px;
+      justify-content: center;
+    }
+
+    .indicator {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--border);
+      cursor: pointer;
+      transition: all 0.3s;
+    }
+
+    .indicator.active {
+      background: #B8956D;
+      width: 24px;
+      border-radius: 4px;
+    }
+
+    /* ── WHY CHOOSE ── */
+    .why-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .why-card {
+      background: var(--bg-card);
+      border-radius: var(--radius-lg);
+      padding: 32px;
+      border: 1px solid var(--border);
+      transition: all 0.3s;
+    }
+
+    .why-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 12px 32px rgba(0,0,0,0.08);
+      border-color: #B8956D;
+    }
+
+    .why-icon {
+      width: 56px;
+      height: 56px;
+      background: linear-gradient(135deg, #B8956D 0%, #8B7355 100%);
+      border-radius: var(--radius);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      font-size: 28px;
+      margin-bottom: 16px;
+    }
+
+    .why-title {
+      font-size: 18px;
+      font-weight: 600;
+      margin-bottom: 12px;
+      color: var(--text);
+    }
+
+    .why-text {
+      font-size: 14px;
+      color: var(--muted);
+      line-height: 1.7;
+    }
+
+    /* ── FORM ── */
+    .form-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+      margin-bottom: 24px;
+    }
+
+    .form-group {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .form-group.full {
+      grid-column: 1 / -1;
+    }
+
+    .form-group label {
+      font-size: 14px;
+      font-weight: 600;
+      margin-bottom: 8px;
+      color: var(--text);
+    }
+
+    .form-group input,
+    .form-group textarea,
+    .form-group select {
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 12px 16px;
+      font-family: inherit;
+      font-size: 14px;
+      color: var(--text);
+      background: var(--bg-card);
+      transition: all 0.3s;
+    }
+
+    .form-group input:focus,
+    .form-group textarea:focus,
+    .form-group select:focus {
+      outline: none;
+      border-color: #B8956D;
+      box-shadow: 0 0 0 3px rgba(184, 149, 109, 0.1);
+    }
+
+    .form-group textarea {
+      resize: vertical;
+      min-height: 120px;
+    }
+
+    .submit-btn {
+      background: linear-gradient(135deg, #B8956D 0%, #8B7355 100%);
+      color: #fff;
+      border: none;
+      border-radius: var(--radius);
+      padding: 14px 32px;
+      font-size: 15px;
+      font-weight: 600;
+      font-family: inherit;
+      cursor: pointer;
+      transition: all 0.3s;
+    }
+
+    .submit-btn:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 8px 24px rgba(184, 149, 109, 0.35);
+    }
+
+    /* ── CONTACT ── */
+    .contact-row {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .contact-card {
+      background: var(--bg-card);
+      border-radius: var(--radius-lg);
+      padding: 32px;
+      border: 1px solid var(--border);
+      display: flex;
+      gap: 16px;
+    }
+
+    .contact-icon {
+      font-size: 32px;
+      color: #B8956D;
+      flex-shrink: 0;
+    }
+
+    .contact-label {
+      font-size: 13px;
+      letter-spacing: 1.2px;
+      text-transform: uppercase;
+      color: #B8956D;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+
+    .contact-val {
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--text);
+      margin-bottom: 8px;
+      line-height: 1.6;
+    }
+
+    .contact-note {
+      font-size: 12px;
+      color: var(--muted);
+      margin-bottom: 12px;
+    }
+
+    .wa-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: linear-gradient(135deg, #25D366 0%, #20BA5A 100%);
+      color: #fff;
+      text-decoration: none;
+      padding: 8px 14px;
+      border-radius: var(--radius);
+      font-size: 12px;
+      font-weight: 600;
+      transition: all 0.3s;
+    }
+
+    .wa-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 4px 12px rgba(37, 211, 102, 0.3);
+    }
+
+    /* ── FOOTER ── */
+    footer {
+      background: var(--black);
+      color: #fff;
+      text-align: center;
+      padding: 32px 40px;
+      font-size: 14px;
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .footer-logo {
+      font-size: 16px;
+      font-weight: 700;
+      margin-bottom: 12px;
+      letter-spacing: 1px;
+    }
+
+    .footer-copy {
+      font-size: 12px;
+      color: rgba(255, 255, 255, 0.7);
+    }
+
+    /* ── TITLE HIGHLIGHT STYLE ── */
+    .title-highlight {
+      display: inline-block;
+      background: #5a5a5a;
+      color: #fff;
+      padding: 8px 20px;
+      border-radius: var(--radius);
+      font-size: 48px;
+      font-weight: 700;
+    }
+
+    /* ── ENHANCED GET QUOTE BUTTON ── */
+    .get-quote-btn {
+      background: linear-gradient(135deg, #B8956D 0%, #8B7355 100%);
+      color: #fff;
+      border: none;
+      border-radius: var(--radius);
+      padding: 18px 40px;
+      font-size: 16px;
+      font-weight: 600;
+      font-family: inherit;
+      cursor: pointer;
+      transition: all 0.3s;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .get-quote-btn:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 12px 32px rgba(184, 149, 109, 0.4);
+    }
+
+    @media (max-width: 768px) {
+      .product-grid { grid-template-columns: repeat(2, 1fr); }
+      .brands-grid { grid-template-columns: repeat(2, 1fr); }
+      .why-grid { grid-template-columns: 1fr; }
+      .contact-row { grid-template-columns: 1fr; }
+      .collection-intro { grid-template-columns: 1fr; }
+      .hero { flex-direction: column; gap: 32px; }
+      .stats { grid-template-columns: repeat(2, 1fr); }
+      .form-grid { grid-template-columns: 1fr; }
+      nav { padding: 12px 20px; }
+      .nav-links { gap: 16px; }
+      section { padding: 48px 20px; }
+      .title-highlight { font-size: 32px; }
+    }
+
+    @media (max-width: 640px) {
+      * { box-sizing: border-box; }
+      
+      /* Navigation */
+      nav {
+        padding: 12px 16px;
+        flex-wrap: wrap;
+        gap: 12px;
+      }
+
+      .menu-toggle {
+        display: block;
+        order: 3;
+      }
+
+      .logo {
+        font-size: 14px;
+        order: 1;
+      }
+
+      .logo .sub {
+        font-size: 9px;
+        margin-left: 3px;
+      }
+
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background: var(--bg-card);
+        border-bottom: 1px solid var(--border);
+        flex-direction: column;
+        gap: 0;
+        list-style: none;
+        padding: 16px 0;
+        width: 100%;
+        z-index: 99;
+      }
+
+      .nav-links a {
+        display: block;
+        padding: 12px 20px;
+        font-size: 14px;
+      }
+
+      .nav-cta {
+        order: 2;
+        padding: 8px 16px;
+        font-size: 12px;
+      }
+
+      /* Hero */
+      .hero {
+        padding: 40px 20px 32px;
+        gap: 20px;
+      }
+
+      .hero h1 {
+        font-size: 32px;
+        line-height: 1.2;
+      }
+
+      .hero-sub {
+        font-size: 14px;
+        margin-bottom: 24px;
+      }
+
+      .hero-visual {
+        flex: 0 0 100%;
+        height: 200px;
+      }
+
+      /* Stats */
+      .stats {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 0;
+      }
+
+      .stat {
+        padding: 20px 12px;
+        border-right: none;
+        border-bottom: 1px solid var(--border);
+      }
+
+      .stat:nth-child(odd) {
+        border-right: 1px solid var(--border);
+      }
+
+      .stat-num {
+        font-size: 22px;
+      }
+
+      .stat-label {
+        font-size: 11px;
+      }
+
+      /* Sections */
+      section {
+        padding: 40px 16px;
+      }
+
+      .section-title {
+        font-size: 28px;
+        margin-bottom: 16px;
+      }
+
+      .section-eyebrow {
+        font-size: 10px;
+        margin-bottom: 8px;
+      }
+
+      .section-sub {
+        font-size: 14px;
+        margin-bottom: 24px;
+      }
+
+      /* Products & Brands Grid */
+      .product-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+      }
+
+      .brands-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+      }
+
+      .brand-card {
+        padding: 24px 16px;
+      }
+
+      .brand-logo {
+        width: 60px;
+        height: 60px;
+        font-size: 24px;
+      }
+
+      .brand-name {
+        font-size: 14px;
+      }
+
+      .brand-desc {
+        font-size: 12px;
+        margin-bottom: 12px;
+      }
+
+      /* Buttons */
+      .btn-dark, .btn-outline {
+        padding: 11px 20px;
+        font-size: 13px;
+      }
+
+      .get-quote-btn {
+        padding: 14px 24px;
+        font-size: 14px;
+        width: 100%;
+      }
+
+      /* Carousels */
+      .carousel-section {
+        margin-bottom: 28px;
+        padding: 20px;
+      }
+
+      .carousel-section h3 {
+        font-size: 18px;
+        margin-bottom: 16px;
+      }
+
+      .carousel-slide {
+        aspect-ratio: 1;
+        padding: 20px 16px;
+      }
+
+      .carousel-slide-icon {
+        font-size: 36px;
+        margin-bottom: 10px;
+      }
+
+      .carousel-slide-title {
+        font-size: 16px;
+        margin-bottom: 8px;
+      }
+
+      .carousel-slide-desc {
+        font-size: 12px;
+        margin-bottom: 6px;
+      }
+
+      .carousel-slide-detail {
+        font-size: 11px;
+        margin-top: 6px;
+        padding-top: 6px;
+      }
+
+      .carousel-wrapper {
+        margin-bottom: 16px;
+      }
+
+      .carousel-btn {
+        width: 36px;
+        height: 36px;
+        font-size: 16px;
+      }
+
+      .carousel-indicators {
+        gap: 6px;
+      }
+
+      .indicator {
+        width: 6px;
+        height: 6px;
+      }
+
+      .indicator.active {
+        width: 20px;
+      }
+
+      /* Collection */
+      .collection-intro {
+        gap: 24px;
+      }
+
+      .collection-text h3 {
+        font-size: 20px;
+        margin-bottom: 12px;
+      }
+
+      .collection-text p {
+        font-size: 14px;
+      }
+
+      .collection-text li {
+        font-size: 13px;
+        padding-left: 24px;
+      }
+
+      /* Why Grid */
+      .why-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+      }
+
+      .why-card {
+        padding: 20px;
+      }
+
+      .why-icon {
+        width: 48px;
+        height: 48px;
+        font-size: 24px;
+      }
+
+      .why-title {
+        font-size: 16px;
+        margin-bottom: 8px;
+      }
+
+      .why-text {
+        font-size: 13px;
+      }
+
+      /* Forms */
+      .form-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+      }
+
+      .form-group label {
+        font-size: 13px;
+        margin-bottom: 6px;
+      }
+
+      .form-group input,
+      .form-group textarea,
+      .form-group select {
+        padding: 11px 12px;
+        font-size: 13px;
+      }
+
+      .form-group textarea {
+        min-height: 100px;
+      }
+
+      .submit-btn {
+        padding: 12px 24px;
+        font-size: 14px;
+        width: 100%;
+      }
+
+      /* Contact */
+      .contact-row {
+        grid-template-columns: 1fr;
+        gap: 16px;
+      }
+
+      .contact-card {
+        padding: 20px;
+      }
+
+      .contact-icon {
+        font-size: 28px;
+      }
+
+      .contact-label {
+        font-size: 11px;
+      }
+
+      .contact-val {
+        font-size: 14px;
+      }
+
+      .contact-note {
+        font-size: 11px;
+      }
+
+      .wa-btn {
+        padding: 7px 12px;
+        font-size: 11px;
+      }
+
+      /* Title Highlight */
+      .title-highlight {
+        font-size: 28px;
+        padding: 6px 14px;
+      }
+
+      /* Hero Buttons */
+      .hero-btns {
+        flex-direction: column;
+        gap: 12px;
+      }
+
+      .btn-dark, .btn-outline {
+        width: 100%;
+        text-align: center;
+      }
+
+      /* Footer */
+      footer {
+        padding: 24px 16px;
+      }
+
+      .footer-logo {
+        font-size: 14px;
+      }
+
+      .footer-copy {
+        font-size: 11px;
+      }
+
+      .product-card {
+        border-radius: 8px;
+      }
+
+      .product-name {
+        font-size: 13px;
+      }
+
+      .product-price {
+        font-size: 12px;
+      }
+
+      .product-desc {
+        font-size: 11px;
+        margin-bottom: 10px;
+      }
+
+      .product-btn {
+        padding: 7px 10px;
+        font-size: 11px;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .section-title {
+        font-size: 24px;
+      }
+
+      .hero h1 {
+        font-size: 26px;
+      }
+
+      .title-highlight {
+        font-size: 24px;
+        padding: 5px 12px;
+      }
+
+      .carousel-slide {
+        aspect-ratio: 1.1;
+        padding: 16px 12px;
+      }
+
+      .carousel-slide-icon {
+        font-size: 32px;
+      }
+
+      .product-grid, .brands-grid {
+        grid-template-columns: 1fr;
+      }
+
+      nav {
+        padding: 10px 12px;
+      }
+
+      .logo {
+        font-size: 12px;
+      }
+
+      .nav-cta {
+        padding: 7px 14px;
+        font-size: 11px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav>
+    <div class="logo">
+      <span class="star">★</span>
+      <span>Seven Star</span>
+      <span class="sub">GARMENTS</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#products">Products</a></li>
+      <li><a href="#brands">Brands</a></li>
+      <li><a href="#collection">Collection</a></li>
+      <li><a href="#inquiry">Inquiry</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+    <button class="nav-cta" onclick="document.getElementById('inquiry').scrollIntoView({behavior:'smooth'});">Get Quote</button>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-text">
+      <div class="hero-badge">Wholesale Jeans Manufacturer</div>
+      <h1>Premium <em>Denim</em> for Retailers & Resellers</h1>
+      <p class="hero-sub">Baggy fits, straight cuts, and custom washes. Direct from factory. ₹450–₹650 per piece on bulk orders. PAN India delivery.</p>
+      <div class="hero-btns">
+        <button class="btn-dark" onclick="document.getElementById('inquiry').scrollIntoView({behavior:'smooth'});">Request Quote</button>
+        <button class="btn-outline" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'});">Contact Us</button>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <i class="ti ti-shirt"></i>
+      <span>Premium Denim Quality</span>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <div class="stats">
+    <div class="stat">
+      <div class="stat-num">500+</div>
+      <div class="stat-label">Orders Delivered</div>
+    </div>
+    <div class="stat">
+      <div class="stat-num">₹450–₹650</div>
+      <div class="stat-label">Wholesale Price/pc</div>
+    </div>
+    <div class="stat">
+      <div class="stat-num">24–48hrs</div>
+      <div class="stat-label">Dispatch Time</div>
+    </div>
+    <div class="stat">
+      <div class="stat-num">Pan India</div>
+      <div class="stat-label">Delivery Coverage</div>
+    </div>
+  </div>
+
+  <!-- FEATURED PRODUCTS -->
+  <section id="products">
+    <div class="section-eyebrow">Our Range</div>
+    <div class="section-title">Featured Products</div>
+    <p class="section-sub">Explore our bestselling denim styles designed for modern retailers.</p>
+
+    <div class="product-grid">
+      <div class="product-card">
+        <div class="product-image">👖</div>
+        <div class="product-info">
+          <div class="product-name">Classic Baggy Fit</div>
+          <div class="product-price">₹480–₹550/pc</div>
+          <div class="product-desc">Comfortable, relaxed fit. Perfect for everyday wear.</div>
+          <button class="product-btn" onclick="requestSample('Classic Baggy Fit')">Request Sample</button>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="product-image">👖</div>
+        <div class="product-info">
+          <div class="product-name">Regular Straight Cut</div>
+          <div class="product-price">₹450–₹550/pc</div>
+          <div class="product-desc">Timeless straight-leg style. Versatile and durable.</div>
+          <button class="product-btn" onclick="requestSample('Regular Straight Cut')">Request Sample</button>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="product-image">👖</div>
+        <div class="product-info">
+          <div class="product-name">Wide Leg Baggy</div>
+          <div class="product-price">₹520–₹600/pc</div>
+          <div class="product-desc">Bold, oversized silhouette. Trendy and statement-making.</div>
+          <button class="product-btn" onclick="requestSample('Wide Leg Baggy')">Request Sample</button>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="product-image">👖</div>
+        <div class="product-info">
+          <div class="product-name">Slim Straight Cut</div>
+          <div class="product-price">₹450–₹520/pc</div>
+          <div class="product-desc">Sleek, modern fit. Perfect for contemporary styles.</div>
+          <button class="product-btn" onclick="requestSample('Slim Straight Cut')">Request Sample</button>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="product-image">👖</div>
+        <div class="product-info">
+          <div class="product-name">Cargo Baggy Denim</div>
+          <div class="product-price">₹550–₹650/pc</div>
+          <div class="product-desc">Utility-inspired with multiple pockets. Functional design.</div>
+          <button class="product-btn" onclick="requestSample('Cargo Baggy Denim')">Request Sample</button>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="product-image">👖</div>
+        <div class="product-info">
+          <div class="product-name">Custom OEM Designs</div>
+          <div class="product-price">₹600–₹800/pc</div>
+          <div class="product-desc">Fully customizable. Your brand, your specifications.</div>
+          <button class="product-btn" onclick="requestSample('Custom OEM Designs')">Request Sample</button>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="product-image">👖</div>
+        <div class="product-info">
+          <div class="product-name">Stone Wash Vintage</div>
+          <div class="product-price">₹520–₹600/pc</div>
+          <div class="product-desc">Retro aesthetic with modern comfort. Trending now.</div>
+          <button class="product-btn" onclick="requestSample('Stone Wash Vintage')">Request Sample</button>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="product-image">👖</div>
+        <div class="product-info">
+          <div class="product-name">Acid Wash Edgy</div>
+          <div class="product-price">₹550–₹620/pc</div>
+          <div class="product-desc">Bold, artistic wash. Unique and eye-catching.</div>
+          <button class="product-btn" onclick="requestSample('Acid Wash Edgy')">Request Sample</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- OUR BRANDS (STAYS IN PLACE) -->
+  <section id="brands" class="alt">
+    <div class="section-eyebrow">Our Brands</div>
+    <div class="section-title"><span class="title-highlight">Premium Collections</span></div>
+    <p class="section-sub">Discover our range of trusted denim brands crafted for retailers and resellers across India.</p>
+
+    <div class="brands-grid">
+      <div class="brand-card">
+        <div class="brand-logo">DM</div>
+        <div class="brand-name">Diamond</div>
+        <div class="brand-desc">Premium luxury denim collection. Exclusive finishes and designs for the sophisticated retailer.</div>
+        <button class="get-quote-btn" onclick="document.getElementById('inquiry').scrollIntoView({behavior:'smooth'});">
+          <i class="ti ti-quote"></i> Get Quote
+        </button>
+      </div>
+
+      <div class="brand-card">
+        <div class="brand-logo">R100</div>
+        <div class="brand-name">Right 100</div>
+        <div class="brand-desc">Perfect fit guaranteed. Premium 100% cotton denim with superior comfort and durability.</div>
+        <button class="get-quote-btn" onclick="document.getElementById('inquiry').scrollIntoView({behavior:'smooth'});">
+          <i class="ti ti-quote"></i> Get Quote
+        </button>
+      </div>
+
+      <div class="brand-card">
+        <div class="brand-logo">STM</div>
+        <div class="brand-name">Stoma</div>
+        <div class="brand-desc">Contemporary styling with exceptional craftsmanship. Trending designs for modern fashion.</div>
+        <button class="get-quote-btn" onclick="document.getElementById('inquiry').scrollIntoView({behavior:'smooth'});">
+          <i class="ti ti-quote"></i> Get Quote
+        </button>
+      </div>
+
+      <div class="brand-card">
+        <div class="brand-logo">RD</div>
+        <div class="brand-name">Roadster</div>
+        <div class="brand-desc">Bold and adventurous styles. Perfect for retailers seeking statement pieces and trend-forward designs.</div>
+        <button class="get-quote-btn" onclick="document.getElementById('inquiry').scrollIntoView({behavior:'smooth'});">
+          <i class="ti ti-quote"></i> Get Quote
+        </button>
+      </div>
+
+      <div class="brand-card">
+        <div class="brand-logo">R21</div>
+        <div class="brand-name">Ruffshot R21</div>
+        <div class="brand-desc">Contemporary edge and innovation. Trending collections always. For the fashion-forward customer.</div>
+        <button class="get-quote-btn" onclick="document.getElementById('inquiry').scrollIntoView({behavior:'smooth'});">
+          <i class="ti ti-quote"></i> Get Quote
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- OUR COLLECTION (MOVED BELOW OUR BRANDS) -->
+  <section id="collection">
+    <div class="section-eyebrow">Curated Range</div>
+    <div class="section-title">Our Collection</div>
+
+    <div class="collection-intro">
+      <div class="collection-text">
+        <h3>What Sets Our Denim Apart</h3>
+        <p>We manufacture denim that speaks to today's fashion-forward retailers. Each piece is crafted with precision, attention to detail, and wholesale-first mindset.</p>
+        <ul>
+          <li>Premium 100% cotton and blended fabrics</li>
+          <li>Custom wash options: stone, acid, indigo, raw</li>
+          <li>Minimum order quantities from 100 pieces</li>
+          <li>Competitive wholesale pricing at scale</li>
+          <li>Quick turnaround: dispatch in 24–48 hours</li>
+          <li>Dedicated account support for bulk buyers</li>
+        </ul>
+        <button class="btn-dark" onclick="document.getElementById('inquiry').scrollIntoView({behavior:'smooth'});">View Full Catalog</button>
+      </div>
+      <div class="collection-image">
+        <i class="ti ti-package"></i>
+      </div>
+    </div>
+
+    <!-- WASH STYLES CAROUSEL -->
+    <div class="carousel-section">
+      <h3>🎨 Popular Wash Styles</h3>
+      <div class="carousel-wrapper">
+        <div class="carousel-container">
+          <div class="carousel-track">
+            <div class="carousel-slide">
+              <div class="carousel-slide-icon">🔵</div>
+              <div class="carousel-slide-title">Deep Indigo</div>
+              <div class="carousel-slide-desc">Rich, timeless indigo dye crafted traditionally.</div>
+              <div class="carousel-slide-detail">✓ Classic look<br>✓ Long-lasting color<br>✓ Versatile for all seasons</div>
+            </div>
+            <div class="carousel-slide">
+              <div class="carousel-slide-icon">⚪</div>
+              <div class="carousel-slide-title">Stone Wash</div>
+              <div class="carousel-slide-desc">Vintage-inspired worn aesthetic with character.</div>
+              <div class="carousel-slide-detail">✓ Retro revival<br>✓ Soft & comfortable<br>✓ Perfect for casual wear</div>
+            </div>
+            <div class="carousel-slide">
+              <div class="carousel-slide-icon">✨</div>
+              <div class="carousel-slide-title">Acid Wash</div>
+              <div class="carousel-slide-desc">Bold, artistic patterns with unique character.</div>
+              <div class="carousel-slide-detail">✓ Eye-catching<br>✓ Statement piece<br>✓ Trendy & fashionable</div>
+            </div>
+            <div class="carousel-slide">
+              <div class="carousel-slide-icon">🌀</div>
+              <div class="carousel-slide-title">Raw Denim</div>
+              <div class="carousel-slide-desc">Undyed, untreated premium fabric quality.</div>
+              <div class="carousel-slide-detail">✓ Premium feel<br>✓ Custom fading<br>✓ Connoisseur's choice</div>
+            </div>
+          </div>
+        </div>
+        <div class="carousel-controls">
+          <button class="carousel-btn" onclick="prevSlide(0)">❮</button>
+          <button class="carousel-btn" onclick="nextSlide(0)">❯</button>
+        </div>
+      </div>
+      <div class="carousel-indicators">
+        <span class="indicator active" onclick="moveCarousel(0, 0)"></span>
+        <span class="indicator" onclick="moveCarousel(0, 1)"></span>
+        <span class="indicator" onclick="moveCarousel(0, 2)"></span>
+        <span class="indicator" onclick="moveCarousel(0, 3)"></span>
+      </div>
+    </div>
+
+    <!-- FIT STYLES CAROUSEL -->
+    <div class="carousel-section">
+      <h3>👖 Available Fits & Silhouettes</h3>
+      <div class="carousel-wrapper">
+        <div class="carousel-container">
+          <div class="carousel-track">
+            <div class="carousel-slide">
+              <div class="carousel-slide-icon">👖</div>
+              <div class="carousel-slide-title">Classic Baggy</div>
+              <div class="carousel-slide-desc">Relaxed, comfortable silhouette for everyday wear.</div>
+              <div class="carousel-slide-detail">✓ Maximum comfort<br>✓ Timeless style<br>✓ All body types</div>
+            </div>
+            <div class="carousel-slide">
+              <div class="carousel-slide-icon">👖</div>
+              <div class="carousel-slide-title">Straight Leg</div>
+              <div class="carousel-slide-desc">Timeless, versatile cut that works for every occasion.</div>
+              <div class="carousel-slide-detail">✓ Universal appeal<br>✓ Easy to style<br>✓ Season proof</div>
+            </div>
+            <div class="carousel-slide">
+              <div class="carousel-slide-icon">👖</div>
+              <div class="carousel-slide-title">Slim Fit</div>
+              <div class="carousel-slide-desc">Modern, sleek silhouette for contemporary style statement.</div>
+              <div class="carousel-slide-detail">✓ Modern appeal<br>✓ Flattering fit<br>✓ Trend forward</div>
+            </div>
+            <div class="carousel-slide">
+              <div class="carousel-slide-icon">👖</div>
+              <div class="carousel-slide-title">Wide Leg</div>
+              <div class="carousel-slide-desc">Bold, oversized fit that makes a statement.</div>
+              <div class="carousel-slide-detail">✓ Fashion forward<br>✓ Premium look<br>✓ High visibility</div>
+            </div>
+          </div>
+        </div>
+        <div class="carousel-controls">
+          <button class="carousel-btn" onclick="prevSlide(1)">❮</button>
+          <button class="carousel-btn" onclick="nextSlide(1)">❯</button>
+        </div>
+      </div>
+      <div class="carousel-indicators">
+        <span class="indicator active" onclick="moveCarousel(1, 0)"></span>
+        <span class="indicator" onclick="moveCarousel(1, 1)"></span>
+        <span class="indicator" onclick="moveCarousel(1, 2)"></span>
+        <span class="indicator" onclick="moveCarousel(1, 3)"></span>
+      </div>
+    </div>
+
+    <!-- SIZE RANGE CAROUSEL -->
+    <div class="carousel-section">
+      <h3>📏 Size Range & Customization Options</h3>
+      <div class="carousel-wrapper">
+        <div class="carousel-container">
+          <div class="carousel-track">
+            <div class="carousel-slide">
+              <div class="carousel-slide-icon">📏</div>
+              <div class="carousel-slide-title">XS to 5XL</div>
+              <div class="carousel-slide-desc">Complete size spectrum covering all body types.</div>
+              <div class="carousel-slide-detail">✓ Inclusive sizing<br>✓ Custom measurements<br>✓ Perfect fit guaranteed</div>
+            </div>
+            <div class="carousel-slide">
+              <div class="carousel-slide-icon">🎨</div>
+              <div class="carousel-slide-title">Custom Washes</div>
+              <div class="carousel-slide-desc">Any wash or finish you need. Full customization available.</div>
+              <div class="carousel-slide-detail">✓ Unlimited options<br>✓ Brand identity<br>✓ MOQ friendly</div>
+            </div>
+            <div class="carousel-slide">
+              <div class="carousel-slide-icon">🧵</div>
+              <div class="carousel-slide-title">Premium Fabrics</div>
+              <div class="carousel-slide-desc">100% cotton or blended options. Durability guaranteed.</div>
+              <div class="carousel-slide-detail">✓ High quality<br>✓ Long lasting<br>✓ Comfort assured</div>
+            </div>
+            <div class="carousel-slide">
+              <div class="carousel-slide-icon">✅</div>
+              <div class="carousel-slide-title">Quality Control</div>
+              <div class="carousel-slide-desc">Every piece checked. Consistency across all orders.</div>
+              <div class="carousel-slide-detail">✓ Strict standards<br>✓ Zero defects<br>✓ Batch certified</div>
+            </div>
+          </div>
+        </div>
+        <div class="carousel-controls">
+          <button class="carousel-btn" onclick="prevSlide(2)">❮</button>
+          <button class="carousel-btn" onclick="nextSlide(2)">❯</button>
+        </div>
+      </div>
+      <div class="carousel-indicators">
+        <span class="indicator active" onclick="moveCarousel(2, 0)"></span>
+        <span class="indicator" onclick="moveCarousel(2, 1)"></span>
+        <span class="indicator" onclick="moveCarousel(2, 2)"></span>
+        <span class="indicator" onclick="moveCarousel(2, 3)"></span>
+      </div>
+    </div>
+
+    <!-- FABRIC OPTIONS CAROUSEL -->
+    <div class="carousel-section">
+      <h3>🧬 Fabric Blends & Materials</h3>
+      <div class="carousel-wrapper">
+        <div class="carousel-container">
+          <div class="carousel-track">
+            <div class="carousel-slide">
+              <div class="carousel-slide-icon">🌾</div>
+              <div class="carousel-slide-title">Pure Cotton</div>
+              <div class="carousel-slide-desc">100% organic premium quality fabric.</div>
+              <div class="carousel-slide-detail">✓ Breathable & soft<br>✓ Sustainable choice<br>✓ Maximum comfort</div>
+            </div>
+            <div class="carousel-slide">
+              <div class="carousel-slide-icon">🔗</div>
+              <div class="carousel-slide-title">Cotton Blend</div>
+              <div class="carousel-slide-desc">Cotton + Polyester mix for enhanced performance.</div>
+              <div class="carousel-slide-detail">✓ Better stretch<br>✓ Superior recovery<br>✓ Long lasting</div>
+            </div>
+            <div class="carousel-slide">
+              <div class="carousel-slide-icon">💪</div>
+              <div class="carousel-slide-title">Heavy Weight</div>
+              <div class="carousel-slide-desc">Sturdy, durable for demanding hardwear use.</div>
+              <div class="carousel-slide-detail">✓ High durability<br>✓ Professional look<br>✓ Work ready</div>
+            </div>
+            <div class="carousel-slide">
+              <div class="carousel-slide-icon">🪶</div>
+              <div class="carousel-slide-title">Light Weight</div>
+              <div class="carousel-slide-desc">Summer-friendly, comfortable all day wear.</div>
+              <div class="carousel-slide-detail">✓ Perfect for heat<br>✓ Easy to care<br>✓ Quick dry</div>
+            </div>
+          </div>
+        </div>
+        <div class="carousel-controls">
+          <button class="carousel-btn" onclick="prevSlide(3)">❮</button>
+          <button class="carousel-btn" onclick="nextSlide(3)">❯</button>
+        </div>
+      </div>
+      <div class="carousel-indicators">
+        <span class="indicator active" onclick="moveCarousel(3, 0)"></span>
+        <span class="indicator" onclick="moveCarousel(3, 1)"></span>
+        <span class="indicator" onclick="moveCarousel(3, 2)"></span>
+        <span class="indicator" onclick="moveCarousel(3, 3)"></span>
+      </div>
+    </div>
+
+    <!-- PRICING CAROUSEL -->
+    <div class="carousel-section">
+      <h3>💰 Bulk Pricing Tiers & Value</h3>
+      <div class="carousel-wrapper">
+        <div class="carousel-container">
+          <div class="carousel-track">
+            <div class="carousel-slide">
+              <div class="carousel-slide-icon">📦</div>
+              <div class="carousel-slide-title">100–200 pcs</div>
+              <div class="carousel-slide-desc">₹650/pc ideal for testing market.</div>
+              <div class="carousel-slide-detail">✓ Lower commitment<br>✓ Perfect for new shops<br>✓ Quick delivery</div>
+            </div>
+            <div class="carousel-slide">
+              <div class="carousel-slide-icon">📦📦</div>
+              <div class="carousel-slide-title">200–500 pcs</div>
+              <div class="carousel-slide-desc">₹580/pc better profit margins.</div>
+              <div class="carousel-slide-detail">✓ Growing business<br>✓ Better margins<br>✓ Bulk discount</div>
+            </div>
+            <div class="carousel-slide">
+              <div class="carousel-slide-icon">📦📦📦</div>
+              <div class="carousel-slide-title">500–1000 pcs</div>
+              <div class="carousel-slide-desc">₹520/pc wholesale rates unlocked.</div>
+              <div class="carousel-slide-detail">✓ Serious volume<br>✓ Max discount<br>✓ Priority handling</div>
+            </div>
+            <div class="carousel-slide">
+              <div class="carousel-slide-icon">🏭</div>
+              <div class="carousel-slide-title">1000+ pcs</div>
+              <div class="carousel-slide-desc">₹450/pc maximum special pricing.</div>
+              <div class="carousel-slide-detail">✓ Dedicated support<br>✓ Custom terms<br>✓ Exclusive benefits</div>
+            </div>
+          </div>
+        </div>
+        <div class="carousel-controls">
+          <button class="carousel-btn" onclick="prevSlide(4)">❮</button>
+          <button class="carousel-btn" onclick="nextSlide(4)">❯</button>
+        </div>
+      </div>
+      <div class="carousel-indicators">
+        <span class="indicator active" onclick="moveCarousel(4, 0)"></span>
+        <span class="indicator" onclick="moveCarousel(4, 1)"></span>
+        <span class="indicator" onclick="moveCarousel(4, 2)"></span>
+        <span class="indicator" onclick="moveCarousel(4, 3)"></span>
+      </div>
+    </div>
+
+    <!-- DELIVERY CAROUSEL -->
+    <div class="carousel-section">
+      <h3>🚚 Delivery & Logistics Excellence</h3>
+      <div class="carousel-wrapper">
+        <div class="carousel-container">
+          <div class="carousel-track">
+            <div class="carousel-slide">
+              <div class="carousel-slide-icon">⚡</div>
+              <div class="carousel-slide-title">24–48 Hour Dispatch</div>
+              <div class="carousel-slide-desc">Fast turnaround from our Goregaon facility.</div>
+              <div class="carousel-slide-detail">✓ Quick processing<br>✓ PAN India coverage<br>✓ On time delivery</div>
+            </div>
+            <div class="carousel-slide">
+              <div class="carousel-slide-icon">🚚</div>
+              <div class="carousel-slide-title">Nationwide Delivery</div>
+              <div class="carousel-slide-desc">All Indian states covered with reliable partners.</div>
+              <div class="carousel-slide-detail">✓ Extensive network<br>✓ Trusted couriers<br>✓ Safe handling</div>
+            </div>
+            <div class="carousel-slide">
+              <div class="carousel-slide-icon">📍</div>
+              <div class="carousel-slide-title">Tracking Support</div>
+              <div class="carousel-slide-desc">Real-time tracking with dedicated customer support.</div>
+              <div class="carousel-slide-detail">✓ Live updates<br>✓ 24/7 support<br>✓ Peace of mind</div>
+            </div>
+            <div class="carousel-slide">
+              <div class="carousel-slide-icon">💼</div>
+              <div class="carousel-slide-title">B2B Friendly Terms</div>
+              <div class="carousel-slide-desc">Wholesale accounts with easy returns and exchanges.</div>
+              <div class="carousel-slide-detail">✓ Flexible terms<br>✓ Easy returns<br>✓ Business focused</div>
+            </div>
+          </div>
+        </div>
+        <div class="carousel-controls">
+          <button class="carousel-btn" onclick="prevSlide(5)">❮</button>
+          <button class="carousel-btn" onclick="nextSlide(5)">❯</button>
+        </div>
+      </div>
+      <div class="carousel-indicators">
+        <span class="indicator active" onclick="moveCarousel(5, 0)"></span>
+        <span class="indicator" onclick="moveCarousel(5, 1)"></span>
+        <span class="indicator" onclick="moveCarousel(5, 2)"></span>
+        <span class="indicator" onclick="moveCarousel(5, 3)"></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY CHOOSE US -->
+  <section class="alt">
+    <div class="section-eyebrow">Our Advantage</div>
+    <div class="section-title">Why Choose Seven Star Garments?</div>
+    <p class="section-sub">We're not just another denim manufacturer. We're your wholesale partner.</p>
+
+    <div class="why-grid">
+      <div class="why-card">
+        <div class="why-icon"><i class="ti ti-coin-rupee"></i></div>
+        <div class="why-title">Wholesale Pricing</div>
+        <div class="why-text">Direct from factory means you save on every unit. Better margins for your retail business.</div>
+      </div>
+      <div class="why-card">
+        <div class="why-icon"><i class="ti ti-truck-delivery"></i></div>
+        <div class="why-title">PAN India Delivery</div>
+        <div class="why-text">We deliver to retailers, distributors, and resellers across all Indian states. Bulk dispatch always available.</div>
+      </div>
+      <div class="why-card">
+        <div class="why-icon"><i class="ti ti-palette"></i></div>
+        <div class="why-title">Custom Wash & Styles</div>
+        <div class="why-text">Stone wash, acid wash, indigo, raw denim — full customization on minimum order quantities.</div>
+      </div>
+      <div class="why-card">
+        <div class="why-icon"><i class="ti ti-certificate"></i></div>
+        <div class="why-title">Consistent Quality</div>
+        <div class="why-text">Every batch goes through strict QC checks. Same quality whether you order 100 or 10,000 pieces.</div>
+      </div>
+      <div class="why-card">
+        <div class="why-icon"><i class="ti ti-headset"></i></div>
+        <div class="why-title">Dedicated Support</div>
+        <div class="why-text">Wholesale-first service. A dedicated point of contact for every bulk buyer — no run-around.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INQUIRY FORM -->
+  <section id="inquiry">
+    <div class="section-eyebrow">Wholesale Inquiry</div>
+    <div class="section-title">Request a Quote</div>
+    <p class="section-sub">Fill in your requirements and we'll get back to you within 24 hours.</p>
+
+    <div class="form-grid">
+      <div class="form-group">
+        <label for="name">Your Name *</label>
+        <input type="text" id="name" placeholder="Rajesh Kumar" required />
+      </div>
+      <div class="form-group">
+        <label for="business">Business / Shop Name *</label>
+        <input type="text" id="business" placeholder="Kumar Garments" required />
+      </div>
+      <div class="form-group">
+        <label for="phone">Phone Number *</label>
+        <input type="tel" id="phone" placeholder="+91 98765 43210" required />
+      </div>
+      <div class="form-group">
+        <label for="city">City / State *</label>
+        <input type="text" id="city" placeholder="Surat, Gujarat" required />
+      </div>
+      <div class="form-group">
+        <label for="product">Product Required</label>
+        <select id="product">
+          <option>Classic Baggy Fit</option>
+          <option>Regular Straight Cut</option>
+          <option>Wide Leg Baggy</option>
+          <option>Slim Straight Cut</option>
+          <option>Cargo Baggy Denim</option>
+          <option>Custom / OEM</option>
+          <option>Multiple Products</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label for="qty">Approximate Quantity</label>
+        <select id="qty">
+          <option>100–200 pcs</option>
+          <option>200–500 pcs</option>
+          <option>500–1000 pcs</option>
+          <option>1000+ pcs</option>
+        </select>
+      </div>
+      <div class="form-group full">
+        <label for="notes">Additional Requirements</label>
+        <textarea id="notes" placeholder="Mention wash type, sizes, colors, or any special instructions..."></textarea>
+      </div>
+    </div>
+    <button class="submit-btn" onclick="handleSubmit(this)">Send Inquiry via WhatsApp</button>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="alt">
+    <div class="section-eyebrow">Contact Us</div>
+    <div class="section-title">Get in Touch</div>
+    <p class="section-sub">Visit our showroom or reach us directly for bulk orders and partnerships.</p>
+
+    <div class="contact-row">
+      <div class="contact-card">
+        <i class="ti ti-map-pin contact-icon"></i>
+        <div>
+          <div class="contact-label">Address</div>
+          <div class="contact-val">Seven Star Garments<br>Harmony Mall, Goregaon West<br>Mumbai, Maharashtra</div>
+        </div>
+      </div>
+
+      <div class="contact-card">
+        <i class="ti ti-phone contact-icon"></i>
+        <div>
+          <div class="contact-label">Call / WhatsApp</div>
+          <div class="contact-val">+91 7400 428 365</div>
+          <div class="contact-note">Mon–Sat, 9am–7pm</div>
+          <a class="wa-btn" href="https://wa.me/917400428365?text=Hi!%20I'm%20interested%20in%20your%20wholesale%20jeans.%20Can%20you%20share%20samples%20and%20pricing?" target="_blank" rel="noopener">
+            <i class="ti ti-brand-whatsapp"></i> WhatsApp Us
+          </a>
+        </div>
+      </div>
+
+      <div class="contact-card">
+        <i class="ti ti-mail contact-icon"></i>
+        <div>
+          <div class="contact-label">Email</div>
+          <div class="contact-val">SevenStarGarmentsSales@gmail.com</div>
+          <div class="contact-note" style="margin-top:6px;">Response within 12–24 hours.<br>WhatsApp preferred for quick response.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-logo">Seven ★ Star Garments</div>
+    <div class="footer-copy">© 2025 Seven Star Garments · Harmony Mall, Goregaon West, Mumbai · Premium Wholesale Jeans Manufacturer</div>
+  </footer>
+
+  <script>
+    // Mobile Menu Toggle
+    function toggleMenu() {
+      const nav = document.querySelector('nav');
+      nav.classList.toggle('mobile-open');
+    }
+
+    // Close menu when link is clicked
+    document.querySelectorAll('.nav-links a').forEach(link => {
+      link.addEventListener('click', () => {
+        const nav = document.querySelector('nav');
+        nav.classList.remove('mobile-open');
+      });
+    });
+
+    // Carousel Auto-rotation Setup
+    const carouselData = {
+      0: { currentSlide: 0, autoTimer: null },
+      1: { currentSlide: 0, autoTimer: null },
+      2: { currentSlide: 0, autoTimer: null },
+      3: { currentSlide: 0, autoTimer: null },
+      4: { currentSlide: 0, autoTimer: null },
+      5: { currentSlide: 0, autoTimer: null }
+    };
+
+    function updateCarousel(carouselIndex) {
+      const carousel = document.querySelectorAll('.carousel-container')[carouselIndex];
+      const track = carousel.querySelector('.carousel-track');
+      const indicators = carousel.parentElement.querySelectorAll('.indicator');
+      const currentSlide = carouselData[carouselIndex].currentSlide;
+
+      track.style.transform = `translateX(-${currentSlide * 100}%)`;
+      
+      indicators.forEach((indicator, index) => {
+        if (index === currentSlide) {
+          indicator.classList.add('active');
+        } else {
+          indicator.classList.remove('active');
+        }
+      });
+    }
+
+    function nextSlide(carouselIndex) {
+      carouselData[carouselIndex].currentSlide = (carouselData[carouselIndex].currentSlide + 1) % 4;
+      updateCarousel(carouselIndex);
+      resetAutoTimer(carouselIndex);
+    }
+
+    function prevSlide(carouselIndex) {
+      carouselData[carouselIndex].currentSlide = (carouselData[carouselIndex].currentSlide - 1 + 4) % 4;
+      updateCarousel(carouselIndex);
+      resetAutoTimer(carouselIndex);
+    }
+
+    function moveCarousel(carouselIndex, slideIndex) {
+      carouselData[carouselIndex].currentSlide = slideIndex;
+      updateCarousel(carouselIndex);
+      resetAutoTimer(carouselIndex);
+    }
+
+    function startAutoRotation(carouselIndex) {
+      carouselData[carouselIndex].autoTimer = setInterval(() => {
+        carouselData[carouselIndex].currentSlide = (carouselData[carouselIndex].currentSlide + 1) % 4;
+        updateCarousel(carouselIndex);
+      }, 2000);
+    }
+
+    function resetAutoTimer(carouselIndex) {
+      clearInterval(carouselData[carouselIndex].autoTimer);
+      startAutoRotation(carouselIndex);
+    }
+
+    // Initialize all carousels
+    document.addEventListener('DOMContentLoaded', () => {
+      for (let i = 0; i < 6; i++) {
+        startAutoRotation(i);
+      }
+    });
+
+    // WhatsApp Request Sample Function
+    function requestSample(productName) {
+      const msg = `Hi! I'd like to request a sample of your *${productName}* jeans. Can you share pricing and MOQ details?`;
+      const encoded = encodeURIComponent(msg);
+      window.open(`https://wa.me/917400428365?text=${encoded}`, '_blank');
+    }
+
+    // Form Submission Handler
+    function handleSubmit(btn) {
+      const name = document.getElementById('name').value.trim();
+      const phone = document.getElementById('phone').value.trim();
+      const business = document.getElementById('business').value.trim();
+      const city = document.getElementById('city').value.trim();
+      const product = document.getElementById('product').value;
+      const qty = document.getElementById('qty').value;
+      const notes = document.getElementById('notes').value.trim();
+
+      if (!name || !phone) {
+        alert('Please fill in your name and phone number.');
+        return;
+      }
+
+      const msg =
+        `*New Wholesale Inquiry – Seven Star Garments*\n\n` +
+        `👤 *Name:* ${name}\n` +
+        `🏪 *Business:* ${business || '—'}\n` +
+        `📞 *Phone:* ${phone}\n` +
+        `📍 *City:* ${city || '—'}\n` +
+        `👖 *Product:* ${product}\n` +
+        `📦 *Quantity:* ${qty}\n` +
+        `📝 *Notes:* ${notes || '—'}`;
+
+      const encoded = encodeURIComponent(msg);
+      window.open(`https://wa.me/917400428365?text=${encoded}`, '_blank');
+
+      btn.textContent = '✓ Opening WhatsApp...';
+      btn.style.opacity = '0.8';
+      btn.disabled = true;
+      setTimeout(() => {
+        btn.textContent = 'Send Inquiry via WhatsApp';
+        btn.style.opacity = '1';
+        btn.disabled = false;
+      }, 3000);
+    }
+  </script>
+
+</body>
+</html>
